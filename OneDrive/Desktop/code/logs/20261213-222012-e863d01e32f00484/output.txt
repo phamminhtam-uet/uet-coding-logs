@@ -1,0 +1,10 @@
+=== #1 ===
+<function sum_scores_by_course at 0x0000016955BDB690>
+=== #2 ===
+<function sum_scores_by_course at 0x000001EC4BEFB690>
+=== #3 ===
+<function sum_scores_by_course at 0x000001DE2109B690>
+=== #4 ===
+<function sum_scores_by_course at 0x000001BCA83DB690>
+=== #5 ===
+<function sum_scores_by_course at 0x000001BF74FDB690>

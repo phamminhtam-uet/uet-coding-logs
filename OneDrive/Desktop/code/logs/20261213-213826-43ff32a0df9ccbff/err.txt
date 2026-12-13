@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-vrbnbov5\main.py", line 5
+    if x in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-p5xul_wg\main.py", line 5
+    if x in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ddvz5vqn\main.py", line 5
+    if x in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-vjnaalpt\main.py", line 5
+    if x in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-wvm4ng1x\main.py", line 5
+    if x in b and not in c:
+                      ^^
+SyntaxError: invalid syntax

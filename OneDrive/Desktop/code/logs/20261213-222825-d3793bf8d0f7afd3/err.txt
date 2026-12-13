@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ukz7mu2t\main.py", line 6
+    print("Calculated age is negative("{so_tuoi}"")!")
+                                                    ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-1q1x5xlx\main.py", line 6
+    print("Calculated age is negative("{so_tuoi}"")!")
+                                                    ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-u346wd9_\main.py", line 6
+    print("Calculated age is negative("{so_tuoi}"")!")
+                                                    ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-9amiajse\main.py", line 6
+    print("Calculated age is negative("{so_tuoi}"")!")
+                                                    ^
+SyntaxError: unterminated string literal (detected at line 6)

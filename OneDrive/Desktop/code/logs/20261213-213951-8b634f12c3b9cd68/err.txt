@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-uc_r16nc\main.py", line 4
+    if a == [] or b == []
+                         ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6a1n2iqe\main.py", line 4
+    if a == [] or b == []
+                         ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-9ostsse_\main.py", line 4
+    if a == [] or b == []
+                         ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-9g3bifb6\main.py", line 4
+    if a == [] or b == []
+                         ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6drzs8h3\main.py", line 4
+    if a == [] or b == []
+                         ^
+SyntaxError: expected ':'
