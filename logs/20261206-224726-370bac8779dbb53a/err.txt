@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-68pxz5pe\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ug6i1pfh\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-33nwl0d3\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-k9hfku57\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-_avjayx0\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-9558sypj\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-7cpdwjtq\main.py", line 8
+    if x = perfect_number:
+       ^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

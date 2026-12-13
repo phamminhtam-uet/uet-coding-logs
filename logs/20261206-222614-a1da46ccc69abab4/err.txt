@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-tf2q4ux9\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-tf2q4ux9\main.py", line 4, in is_prime_number
+    for i in range(2, x / 2 + 1):
+             ~~~~~^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-tas5odsq\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-tas5odsq\main.py", line 4, in is_prime_number
+    for i in range(2, x / 2 + 1):
+             ~~~~~^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-qdi6llmn\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-qdi6llmn\main.py", line 4, in is_prime_number
+    for i in range(2, x / 2 + 1):
+             ~~~~~^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-malz8gf8\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-malz8gf8\main.py", line 4, in is_prime_number
+    for i in range(2, x / 2 + 1):
+             ~~~~~^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-8xvgwd9r\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-8xvgwd9r\main.py", line 4, in is_prime_number
+    for i in range(2, x / 2 + 1):
+             ~~~~~^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
