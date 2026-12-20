@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-p2zm2x79\main.py", line 1
+    def count_occurrences(arr, x)
+                                 ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-4coip0g7\main.py", line 1
+    def count_occurrences(arr, x)
+                                 ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-zwivij6x\main.py", line 1
+    def count_occurrences(arr, x)
+                                 ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-d61eh9_5\main.py", line 1
+    def count_occurrences(arr, x)
+                                 ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ajt__9fy\main.py", line 1
+    def count_occurrences(arr, x)
+                                 ^
+SyntaxError: expected ':'

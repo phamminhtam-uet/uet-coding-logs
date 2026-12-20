@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-1tl_de_1\main.py", line 1, in <module>
+    nums = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-yo8iu8dz\main.py", line 1, in <module>
+    nums = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: '[3,'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-xw0kw7_b\main.py", line 1, in <module>
+    nums = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-zxh8hy4v\main.py", line 1, in <module>
+    nums = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-25bz9dp9\main.py", line 1, in <module>
+    nums = list(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'

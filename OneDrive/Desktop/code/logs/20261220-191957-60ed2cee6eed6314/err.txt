@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-adwltb61\main.py", line 6
+    for j in rane(i, n)
+                       ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-68b923gv\main.py", line 6
+    for j in rane(i, n)
+                       ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-mvgln5lo\main.py", line 6
+    for j in rane(i, n)
+                       ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-f8pyujbt\main.py", line 6
+    for j in rane(i, n)
+                       ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ng4w0j9o\main.py", line 6
+    for j in rane(i, n)
+                       ^
+SyntaxError: expected ':'

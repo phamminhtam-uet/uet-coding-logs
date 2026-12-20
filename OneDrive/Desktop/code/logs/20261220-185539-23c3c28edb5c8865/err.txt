@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-2c865_kl\main.py", line 1
+    def bubble_sort(arr)
+                        ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-917_ljog\main.py", line 1
+    def bubble_sort(arr)
+                        ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-4rfxpzck\main.py", line 1
+    def bubble_sort(arr)
+                        ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-n12m7xxa\main.py", line 1
+    def bubble_sort(arr)
+                        ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3k16hw_r\main.py", line 1
+    def bubble_sort(arr)
+                        ^
+SyntaxError: expected ':'

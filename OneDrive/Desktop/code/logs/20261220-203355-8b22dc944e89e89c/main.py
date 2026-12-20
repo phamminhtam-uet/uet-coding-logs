@@ -1,0 +1,6 @@
+a = (input().strip(), 'A')
+b = (input().strip(), 'B')
+c = (input().strip(), 'C')
+d = (input().strip(), 'D')
+kq = sorted([a, b, c, d])
+print(kq[0][1], kq[1][1], kq[2][1], kq[3][1])

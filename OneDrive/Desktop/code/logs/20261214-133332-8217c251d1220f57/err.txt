@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3frn3pis\main.py", line 3
+    print(f"{TB;,1f}")
+               ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-98r0lziz\main.py", line 3
+    print(f"{TB;,1f}")
+               ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-p503ourc\main.py", line 3
+    print(f"{TB;,1f}")
+               ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-m6g4hcsn\main.py", line 3
+    print(f"{TB;,1f}")
+               ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-fj2o8d0a\main.py", line 3
+    print(f"{TB;,1f}")
+               ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
