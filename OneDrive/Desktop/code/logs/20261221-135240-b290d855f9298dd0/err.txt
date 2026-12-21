@@ -1,0 +1,16 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-4rojas_5\main.py", line 1, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '2.4'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-y5aa0y42\main.py", line 8, in <module>
+    print(f"{nghiem:.2f}")
+             ^^^^^^
+NameError: name 'nghiem' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-hdpyqdd_\main.py", line 1, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '0.23'

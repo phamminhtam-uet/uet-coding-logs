@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-_81_qnmc\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-_81_qnmc\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-dpp5fktj\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-dpp5fktj\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ap2pfutp\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ap2pfutp\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-btwtfuh6\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-btwtfuh6\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-jmw0dgt2\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-jmw0dgt2\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3sfsymfq\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3sfsymfq\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6iiaktgg\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6iiaktgg\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3y8wx085\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3y8wx085\main.py", line 4, in classifyNumber
+    for i in rangge(1, n // 2 + 1):
+             ^^^^^^
+NameError: name 'rangge' is not defined. Did you mean: 'range'?

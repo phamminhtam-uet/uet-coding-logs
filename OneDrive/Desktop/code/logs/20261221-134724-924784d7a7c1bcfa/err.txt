@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-giu63jgz\main.py", line 3, in <module>
+    nghiem = -b / a
+             ^^
+TypeError: bad operand type for unary -: 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-59_g38xz\main.py", line 3, in <module>
+    nghiem = -b / a
+             ^^
+TypeError: bad operand type for unary -: 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-xzflnt4i\main.py", line 3, in <module>
+    nghiem = -b / a
+             ^^
+TypeError: bad operand type for unary -: 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-0nuh387a\main.py", line 3, in <module>
+    nghiem = -b / a
+             ^^
+TypeError: bad operand type for unary -: 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-vo3lc02t\main.py", line 3, in <module>
+    nghiem = -b / a
+             ^^
+TypeError: bad operand type for unary -: 'str'

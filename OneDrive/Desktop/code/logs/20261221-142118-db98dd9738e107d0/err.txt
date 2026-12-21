@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6anj_gj2\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-jb4w2y8d\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-0pp9tbru\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-q_df0vfi\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-5kndtaen\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-zgmmse2t\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-drmvcrvp\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-z9pzfzg3\main.py", line 3
+    while n > 0:  
+    ^^^^^
+IndentationError: expected an indented block after function definition on line 1

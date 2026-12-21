@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3o7sc1ea\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-mxg2ab8p\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-2rdr41e3\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-bwg8atcl\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-f1dbhoqe\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-dcq8pfdn\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-vknrvr8y\main.py", line 7
+    vi_tri  2
+            ^
+SyntaxError: invalid syntax

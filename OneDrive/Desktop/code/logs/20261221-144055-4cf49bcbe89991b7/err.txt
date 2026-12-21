@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-bwxqz2a8\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-1v05tb2l\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-o8xnkes5\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-4kd2i0o1\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-vzmkfl8b\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-90bflj2o\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6woqct_q\main.py", line 8
+    if a[i] == a[j] and b[i] 1= b[j]:
+                                     ^
+IndentationError: unindent does not match any outer indentation level

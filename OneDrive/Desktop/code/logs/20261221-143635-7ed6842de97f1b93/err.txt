@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-8fyw6kj3\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-8fyw6kj3\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-lylqmyas\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-lylqmyas\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-h3w9f1z1\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-h3w9f1z1\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-nstbvwjk\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-nstbvwjk\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-fanfldln\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-fanfldln\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-qidegp1x\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-qidegp1x\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-jfqf9afd\main.py", line 10, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-jfqf9afd\main.py", line 6, in is_isomorphic
+    if a[i] == a[j + 1] and b[i] != b[j + 1]:
+               ~^^^^^^^
+IndexError: string index out of range

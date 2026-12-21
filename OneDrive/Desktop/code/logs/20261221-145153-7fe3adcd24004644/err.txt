@@ -1,0 +1,80 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ye_mqo78\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-zo1xy1rl\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-5f1faj3j\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-nbr2a15y\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-36y6p1wl\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-m_o5ylsb\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-hn6hl9oe\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-g35yyux7\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-_m9l54il\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-fmqa5q0e\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6tx1kwy4\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #12 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-s0lo2yxh\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #13 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-7stmkxz6\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #14 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-0uywbbh5\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #15 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-8wtu0q1k\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #16 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-jtu86agx\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #17 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-0dnoflp3\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #18 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-dyfgwlo9\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #19 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6w7hexp3\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent
+=== #20 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-z6d79kz7\main.py", line 2
+    if n == 0:
+IndentationError: unexpected indent

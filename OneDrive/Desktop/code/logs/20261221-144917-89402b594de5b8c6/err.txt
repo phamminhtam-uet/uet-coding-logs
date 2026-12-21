@@ -1,0 +1,12 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-devl5f9a\main.py", line 16, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-mqlgtlfd\main.py", line 16, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line

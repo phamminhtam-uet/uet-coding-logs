@@ -1,0 +1,80 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-l2hpjsvd\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-n8zvus5_\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-wehx13w5\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6r1pa0or\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-3psjldrt\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-cb3i1yws\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ym8fjws_\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #8 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-j94koqf5\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #9 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-yqs66lqy\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #10 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-gjpmbg1w\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #11 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-c95n8lhw\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #12 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-t693uyz8\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #13 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-blsuu6yq\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #14 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-1rzzl1az\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #15 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ueo8che6\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #16 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-0i6xl1d0\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #17 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-lhujav41\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #18 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-om7ri0ts\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #19 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-03xzenru\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #20 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-cv9sntts\main.py", line 3
+    for i in range(n):
+IndentationError: expected an indented block after 'for' statement on line 3

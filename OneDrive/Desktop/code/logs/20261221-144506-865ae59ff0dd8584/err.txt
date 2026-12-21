@@ -1,0 +1,6 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-01iqhcno\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line

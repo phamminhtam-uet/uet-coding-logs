@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-h_q8kbhy\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-wpsmvb32\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line

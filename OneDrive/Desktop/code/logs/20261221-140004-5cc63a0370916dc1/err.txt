@@ -1,0 +1,28 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-b2ju78mc\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-m17r9akx\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-h77rzi16\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-dwukla73\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ax39gapg\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ymo6tth_\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-avj0k1_4\main.py", line 5
+    while b  < a and a > 0:
+IndentationError: unexpected indent

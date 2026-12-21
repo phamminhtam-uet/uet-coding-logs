@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-hofium04\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-dqkvh75d\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-h2fv1hht\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-b3aeb0gd\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-wqvl9yrv\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-8rde8suk\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-f1_opjr0\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-qqov6bed\main.py", line 5
+    if n % i == 0
+                 ^
+SyntaxError: expected ':'

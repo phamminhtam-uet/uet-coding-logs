@@ -1,0 +1,38 @@
+=== #1 ===
+Process killed due to timeout
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-6oafdowr\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-kztj4g8e\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-tqrverkq\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-krjfjo3j\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-p0d8tz4o\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\py-run-ujrac16k\main.py", line 4, in <module>
+    a = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
